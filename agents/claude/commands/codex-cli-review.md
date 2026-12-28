@@ -1,7 +1,7 @@
 ---
 description: Review uncommitted changes using Codex CLI (not MCP). Codex autonomously explores the entire project.
 argument-hint: [--base <branch>] [--title "<text>"] [--prompt "<text>"]
-allowed-tools: Bash(bash:*)
+allowed-tools: Bash(bash:*), Bash(codex review:*), Bash(git:*), Read, Grep, Glob
 ---
 
 ⚠️ **Must read and follow the skill below before executing this command:**
@@ -23,19 +23,13 @@ Use Codex CLI to review uncommitted changes.
 $ARGUMENTS
 ```
 
-### Execute Script
+### Execute
 
-```bash
-bash "$HOME/.claude/skills/codex-cli-review/scripts/review.sh" $ARGUMENTS
-```
+Follow the skill to choose the mode from the arguments, then run `codex review` directly.
 
 ## Output
 
-Codex native review format:
-
-- **Summary**: Change overview
-- **Issues**: Critical / Major / Minor / Suggestion
-- **Recommendations**: Improvement suggestions
+Use the report format defined in the skill.
 
 ## Examples
 
